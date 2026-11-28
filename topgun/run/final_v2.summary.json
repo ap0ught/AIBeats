@@ -1,0 +1,9 @@
+{
+  "frames": 95765,
+  "seed_frames": 95765,
+  "policy_changed_frames": 0,
+  "inputs": "/home/cmayfield/Downloads/TopGun-AI-MMC5/logs/final_v2.inputs.txt",
+  "decisions": "/home/cmayfield/Downloads/TopGun-AI-MMC5/logs/final_v2.decisions.json",
+  "first_frame": 0,
+  "last_frame": 95764
+}

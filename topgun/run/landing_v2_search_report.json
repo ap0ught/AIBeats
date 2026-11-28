@@ -1,0 +1,2437 @@
+{
+  "tag": "v2",
+  "attempts": 301,
+  "successes": 300,
+  "success_rate": 0.9966777408637874,
+  "best_distance": 0,
+  "first_success_attempt": 0,
+  "best_params": {
+    "brake_on_spd_hi": 1,
+    "throttle_on_spd_lo": 0,
+    "pitch_len": 6,
+    "pitch_cooldown": 20,
+    "align_len": 3,
+    "align_cooldown": 30,
+    "pitch_down_when_alt_lo": 1,
+    "pitch_up_when_alt_hi": 1,
+    "use_align_cue": 1,
+    "idle_start": 0,
+    "brake_floor": 0,
+    "brake_ceiling": 100000
+  },
+  "cues_consumed_total": {
+    "PAD UP": 178192,
+    "ALT HI SPD HI": 178192,
+    "BRK ON LINE": 178192
+  },
+  "attempts_detail": [
+    {
+      "worker": 0,
+      "attempt": 0,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 0,
+      "attempt": 1,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 2,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 3,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 4,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 5,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 6,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 7,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 8,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 9,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 0,
+      "attempt": 10,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 11,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 12,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 13,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 0,
+      "attempt": 14,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 0,
+      "attempt": 15,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 16,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 17,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 18,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 0,
+      "attempt": 19,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 20,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 21,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 22,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 23,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 24,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 25,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 26,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 27,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 28,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 29,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 30,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 31,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 32,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 33,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 34,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 0,
+      "attempt": 35,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 36,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 37,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 38,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 39,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 40,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 41,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 42,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 43,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 44,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 45,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 46,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 0,
+      "attempt": 47,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 0,
+      "attempt": 48,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 49,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 50,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 0,
+      "attempt": 51,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 0,
+      "attempt": 52,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 53,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 54,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 55,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 56,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 57,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 58,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 59,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 60,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 61,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 62,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 0,
+      "attempt": 63,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 64,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 65,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 66,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 0,
+      "attempt": 67,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 0,
+      "attempt": 68,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 0,
+      "attempt": 69,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 0,
+      "attempt": 70,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 71,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 72,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 73,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 0,
+      "attempt": 74,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 0,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 1,
+      "attempt": 1,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 2,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 3,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 4,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 5,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 6,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 7,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 8,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 1,
+      "attempt": 9,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 10,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 11,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 12,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 13,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 14,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 1,
+      "attempt": 15,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 16,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 17,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 18,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 19,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 20,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 21,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 22,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 1,
+      "attempt": 23,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 24,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 25,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 26,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 27,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 28,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 29,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 30,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 31,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 32,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 33,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 1,
+      "attempt": 34,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 35,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 36,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 37,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 38,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 39,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 40,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 41,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 42,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 43,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 44,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 45,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 46,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 47,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 48,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 49,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 50,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 51,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 52,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 53,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 54,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 55,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 56,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 57,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 58,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 59,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 1,
+      "attempt": 60,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 1,
+      "attempt": 61,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 1,
+      "attempt": 62,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 63,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 64,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 65,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 66,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 67,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 68,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 69,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 1,
+      "attempt": 70,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 71,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 72,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 1,
+      "attempt": 73,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 1,
+      "attempt": 74,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 0,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 2,
+      "attempt": 1,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 2,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 3,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 4,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 5,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 6,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 2,
+      "attempt": 7,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 8,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 9,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 2,
+      "attempt": 10,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 11,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 12,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 13,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 14,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 15,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 16,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 17,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 18,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 2,
+      "attempt": 19,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 20,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 21,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 22,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 23,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 2,
+      "attempt": 24,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 25,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 26,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 2,
+      "attempt": 27,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 28,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 29,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 30,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 2,
+      "attempt": 31,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 2,
+      "attempt": 32,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 2,
+      "attempt": 33,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 2,
+      "attempt": 34,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 2,
+      "attempt": 35,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 36,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 37,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 38,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 39,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 40,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 41,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 2,
+      "attempt": 42,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 43,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 44,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 45,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 2,
+      "attempt": 46,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 2,
+      "attempt": 47,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 48,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 2,
+      "attempt": 49,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 50,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 51,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 52,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 2,
+      "attempt": 53,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 54,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 55,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 56,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 57,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 58,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 2,
+      "attempt": 59,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 60,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 61,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 62,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 63,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 64,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 65,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 66,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 67,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 68,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 2,
+      "attempt": 69,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 70,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 2,
+      "attempt": 71,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 2,
+      "attempt": 72,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 2,
+      "attempt": 73,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 2,
+      "attempt": 74,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 0,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 3,
+      "attempt": 1,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 2,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 3,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 4,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 5,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 3,
+      "attempt": 6,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 7,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 8,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 9,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 3,
+      "attempt": 10,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 11,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 12,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 13,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 14,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 15,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 16,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 17,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 18,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 19,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 20,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 21,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 22,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 23,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 3,
+      "attempt": 24,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 25,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 26,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 27,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 28,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 29,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 30,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 31,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 32,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 33,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 34,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 3,
+      "attempt": 35,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 3,
+      "attempt": 36,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 37,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 38,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 39,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 40,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 41,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 42,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 43,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 44,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 45,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 46,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 47,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 3,
+      "attempt": 48,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 49,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 50,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 51,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 52,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 53,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 3,
+      "attempt": 54,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 55,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 56,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 57,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 58,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 3,
+      "attempt": 59,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 3,
+      "attempt": 60,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 61,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 62,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 63,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 64,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 65,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 66,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 67,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 68,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 69,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "f799da6459de60870b7e4d081206ee3f0b9f119cf380f804a1a488c7f1a8b46b"
+    },
+    {
+      "worker": 3,
+      "attempt": 70,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 3,
+      "attempt": 71,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 72,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 3,
+      "attempt": 73,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    },
+    {
+      "worker": 3,
+      "attempt": 74,
+      "success_recomputed": true,
+      "distance": 0,
+      "frames": 597,
+      "final_ram_sha256": "1ead2e6700a40592ba63e492ac84497e385e0427969a41fd112a613bd2243cac"
+    },
+    {
+      "worker": 99,
+      "attempt": 0,
+      "success_recomputed": false,
+      "distance": 1,
+      "frames": 597,
+      "final_ram_sha256": "14c7e3c2f11ed9f6bc9a0f99ba515e9a8cc4e38ef776eedb013d852a5297bb9c"
+    }
+  ]
+}

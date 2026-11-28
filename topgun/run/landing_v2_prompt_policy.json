@@ -1,0 +1,19 @@
+{
+  "attempt": 0,
+  "params": {
+    "brake_on_spd_hi": 1,
+    "throttle_on_spd_lo": 0,
+    "pitch_len": 6,
+    "pitch_cooldown": 20,
+    "align_len": 3,
+    "align_cooldown": 30,
+    "pitch_down_when_alt_lo": 1,
+    "pitch_up_when_alt_hi": 1,
+    "use_align_cue": 1,
+    "idle_start": 0,
+    "brake_floor": 0,
+    "brake_ceiling": 100000
+  },
+  "success": true,
+  "distance": 1
+}

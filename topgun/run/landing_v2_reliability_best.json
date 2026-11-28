@@ -1,0 +1,74 @@
+{
+  "best": {
+    "attempt": 1,
+    "params": {
+      "brake_on_spd_hi": 1,
+      "throttle_on_spd_lo": 0,
+      "pitch_len": 6,
+      "pitch_cooldown": 6,
+      "align_len": 3,
+      "align_cooldown": 8,
+      "pitch_down_when_alt_lo": 0,
+      "pitch_up_when_alt_hi": 0,
+      "use_align_cue": 0,
+      "idle_start": 0,
+      "brake_floor": 135,
+      "brake_ceiling": 100000
+    },
+    "success": true,
+    "distance": 0
+  },
+  "reps": [
+    {
+      "rep": 0,
+      "success": true,
+      "distance": 0
+    },
+    {
+      "rep": 1,
+      "success": true,
+      "distance": 0
+    },
+    {
+      "rep": 2,
+      "success": true,
+      "distance": 0
+    },
+    {
+      "rep": 3,
+      "success": true,
+      "distance": 0
+    },
+    {
+      "rep": 4,
+      "success": true,
+      "distance": 0
+    },
+    {
+      "rep": 5,
+      "success": true,
+      "distance": 0
+    },
+    {
+      "rep": 6,
+      "success": true,
+      "distance": 0
+    },
+    {
+      "rep": 7,
+      "success": true,
+      "distance": 0
+    },
+    {
+      "rep": 8,
+      "success": true,
+      "distance": 0
+    },
+    {
+      "rep": 9,
+      "success": true,
+      "distance": 0
+    }
+  ],
+  "success_rate": 1.0
+}

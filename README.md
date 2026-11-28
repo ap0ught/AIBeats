@@ -21,6 +21,11 @@ harness, journal, knowledge notes, and the final input movie. Game ROMs are not 
 - Video: [An AI Beat Contra's World Record by 24 Seconds](https://www.youtube.com/watch?v=OaePvbX8jqw)
 - Entry point: `README.md` in the folder; harness in `harness/`.
 
+### Top Gun — `topgun/`
+- Run: 26:33.459 (95,765 NES frames) of reference-seeded, RAM-guided play on the MMC5 + cockpit-guidance ROM; a Python player chooses every controller frame.
+- Entry point: `README.md` in the folder; Python harness in `topgun/`, savestate-based landing search in `landing/`, generated input log in `run/`.
+- Not an autonomous discovery run and not a record claim; the folder README states the limitations explicitly.
+
 ### Ninja Gaiden — `ninja_gaiden/`
 - Run: 11:25, 6.5 s under the 11:32 human record.
 - Video: [Can AI Beat the World Record of Ninja Gaiden (NES)?](https://www.youtube.com/watch?v=VTVDW15C1C8)
@@ -43,6 +48,7 @@ harness, journal, knowledge notes, and the final input movie. Game ROMs are not 
 - `zelda/` — Zelda harness, journal, and run.
 - `battletoads/` — Battletoads harness, journal, and run.
 - `contra/` — Contra harness, journal, and run.
+- `topgun/` — Top Gun Python AI player, corrected guidance IPS, landing search, and TAS input log (ROMs and save states not included).
 - `tetris/` — Tetris harness, two 100-lines runs, and their per-frame verification.
 - `releases/release_ninja_gaiden.zip` — the original Ninja Gaiden release archive from https://github.com/bearsgaming-ui/AIPlaysNinjaGaiden.
 - The archive was unpacked into `ninja_gaiden/` for repository browsing and execution.

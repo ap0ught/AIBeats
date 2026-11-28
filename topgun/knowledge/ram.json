@@ -1,0 +1,30 @@
+{
+  "_comment": "Top Gun (USA) MMC5 + guidance. Addresses from the guidance reverse-engineering report (top-gun-mmc5-guidance-report.md) plus addresses observed during TAS replay. 'tgtlo/tgthi' are the stock speed target bytes.",
+  "fields": {
+    "phase": 156,
+    "mission": 157,
+    "grade": 158,
+    "altlo": 61,
+    "althi": 62,
+    "altflag": 63,
+    "spdlo": 64,
+    "spdhi": 65,
+    "align": 253,
+    "tgtlo": 56,
+    "tgthi": 88,
+    "tanklat": 772,
+    "tankdist": 798,
+    "tankvert": 824,
+    "pad": 241,
+    "altst": 1345,
+    "spdst": 1346,
+    "dbdir": 1347,
+    "dbcnt": 1348,
+    "gphase": 1349,
+    "gphase2": 1350,
+    "cycle": 1351,
+    "latbad": 1352,
+    "verbad": 1353,
+    "distbad": 1354
+  }
+}
