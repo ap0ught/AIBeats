@@ -1,0 +1,7 @@
+# never: the game
+*.nes
+*.zip
+
+# The Python the verifier leaves behind.
+__pycache__/
+*.pyc

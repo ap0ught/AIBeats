@@ -1,0 +1,47 @@
+{
+ "movie": "zelda2q_ai_31m07s.bk2",
+ "movie_sha1": "7150252c9b30587638db631c98ea7f21c39730b1",
+ "rom_whole_sha1": "3701381a82fc7d52b2dd3e8892047b30a114ab43",
+ "rom_headerless_sha1": "be2f5dc8c5ba8ec1a344a71f9fb204750af24fe7",
+ "seconds": 595.4,
+ "bizhawk": {
+  "start_framecount": "1",
+  "movie_loaded": "true",
+  "movie_mode": "PLAY",
+  "movie_length": "112734",
+  "movie_startsfromsavestate": "false",
+  "movie_startsfromsaveram": "false",
+  "movie_header Core": "NesHawk",
+  "movie_header SHA1": "BE2F5DC8C5BA8EC1A344A71F9FB204750AF24FE7",
+  "romhash": "3701381A82FC7D52B2DD3E8892047B30A114AB43",
+  "board": "SxROM",
+  "end_framecount": "112734",
+  "end_movie_mode": "FINISHED"
+ },
+ "core_seen": "NesHawk",
+ "trace_last_frame": 112734,
+ "trace_sha1_2_to_112494": "36ad3b245c3b82a730b48429880d4852a216365c",
+ "ram_sha1_at_112494": "c791376abf0b61d1148560cf808287d6851aede9",
+ "lag_frames_2_to_112494": 20542,
+ "ram_sha1_checkpoints": {
+  "10001": "7f101299978102fbf1336e30fea3472ef997a4c0",
+  "50001": "ab0987fdd875f8dd80bf4f78d5bcdcc66a3199dd",
+  "100001": "175775f961fa222ed18910f5792466523752f30f"
+ },
+ "game": {
+  "first_overworld_frame": 235,
+  "ending_frame": 112494,
+  "death_or_continue_modes": [],
+  "frames_not_second_quest": 0
+ },
+ "shots": {
+  "234": true,
+  "235": true,
+  "112489": true,
+  "112490": true
+ },
+ "time_from_pictures": "Link appears in frame 235's picture, beside Zelda in frame 112,490's: 112,255 frames = 31:07.84",
+ "result": "PASS",
+ "failures": [],
+ "checked_utc": "2026-11-17 19:55:52"
+}

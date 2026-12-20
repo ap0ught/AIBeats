@@ -1,0 +1,99 @@
+{
+ "ours": 112255,
+ "his_video": 116293,
+ "his_nes": 116484.49580666666,
+ "margin_nes": 4229.495806666659,
+ "margin_s": 70.37571143960709,
+ "splits": [
+  {
+   "split": "L2",
+   "our_pose_pic": 13476,
+   "ours_nes": 13242,
+   "his_A": 13722,
+   "his_nes": 13010.4,
+   "delta_nes": 231.6,
+   "seg_ours": 13242.0,
+   "seg_his": 13010.4
+  },
+  {
+   "split": "L1",
+   "our_pose_pic": 29122,
+   "ours_nes": 28888,
+   "his_A": 29913,
+   "his_nes": 29228.0,
+   "delta_nes": -340.0,
+   "seg_ours": 15646,
+   "seg_his": 16217.7
+  },
+  {
+   "split": "L8",
+   "our_pose_pic": 37029,
+   "ours_nes": 36795,
+   "his_A": 38186,
+   "his_nes": 37514.7,
+   "delta_nes": -719.7,
+   "seg_ours": 7907,
+   "seg_his": 8286.6
+  },
+  {
+   "split": "L4",
+   "our_pose_pic": 52307,
+   "ours_nes": 52073,
+   "his_A": 54094,
+   "his_nes": 53448.9,
+   "delta_nes": -1375.9,
+   "seg_ours": 15278,
+   "seg_his": 15934.2
+  },
+  {
+   "split": "L5",
+   "our_pose_pic": 68174,
+   "ours_nes": 67940,
+   "his_A": 70772,
+   "his_nes": 70154.3,
+   "delta_nes": -2214.3,
+   "seg_ours": 15867,
+   "seg_his": 16705.5
+  },
+  {
+   "split": "L6",
+   "our_pose_pic": 75652,
+   "ours_nes": 75418,
+   "his_A": 78347,
+   "his_nes": 77741.8,
+   "delta_nes": -2323.8,
+   "seg_ours": 7478,
+   "seg_his": 7587.5
+  },
+  {
+   "split": "L3",
+   "our_pose_pic": 82330,
+   "ours_nes": 82096,
+   "his_A": 84924,
+   "his_nes": 84329.6,
+   "delta_nes": -2233.6,
+   "seg_ours": 6678,
+   "seg_his": 6587.8
+  },
+  {
+   "split": "L7",
+   "our_pose_pic": 95172,
+   "ours_nes": 94938,
+   "his_A": 99117,
+   "his_nes": 98546.0,
+   "delta_nes": -3608.0,
+   "seg_ours": 12842,
+   "seg_his": 14216.4
+  },
+  {
+   "split": "Zelda",
+   "our_pose_pic": 112489,
+   "ours_nes": 112255,
+   "his_A": 117026,
+   "his_nes": 116484.5,
+   "delta_nes": -4229.5,
+   "seg_ours": 17317,
+   "seg_his": 17938.5
+  }
+ ]
+}

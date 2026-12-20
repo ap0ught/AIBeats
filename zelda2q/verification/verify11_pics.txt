@@ -1,0 +1,60 @@
+﻿=== START (r1 pictures 220-250) ===
+  pic 225: Link-green px in play field 0
+  pic 226: Link-green px in play field 0
+  pic 227: Link-green px in play field 0
+  pic 228: Link-green px in play field 0
+  pic 229: Link-green px in play field 0
+  pic 230: Link-green px in play field 0
+  pic 231: Link-green px in play field 0
+  pic 232: Link-green px in play field 0
+  pic 233: Link-green px in play field 0
+  pic 234: Link-green px in play field 86
+  pic 235: Link-green px in play field 86
+  pic 236: Link-green px in play field 86
+  pic 237: Link-green px in play field 53
+  pic 238: Link-green px in play field 53
+  pic 239: Link-green px in play field 57
+  pic 240: Link-green px in play field 57
+  pic 241: Link-green px in play field 57
+  pic 242: Link-green px in play field 57
+  pic 243: Link-green px in play field 57
+  pic 244: Link-green px in play field 57
+  START picture (Link first appears) = 234
+=== END (r1 pictures 112380-end, x = extra no-button pictures after the last input) ===
+  pic 112479: beside-px 0 below-px 86
+  pic 112480: beside-px 0 below-px 86
+  pic 112481: beside-px 3 below-px 86
+  pic 112482: beside-px 0 below-px 86
+  pic 112483: beside-px 0 below-px 86
+  pic 112484: beside-px 0 below-px 86
+  pic 112485: beside-px 3 below-px 86
+  pic 112486: beside-px 0 below-px 72
+  pic 112487: beside-px 0 below-px 64
+  pic 112488: beside-px 0 below-px 54
+  pic 112489: beside-px 57 below-px 0
+  pic 112490: beside-px 57 below-px 0
+  pic 112491: beside-px 57 below-px 0
+  pic 112492: beside-px 57 below-px 0
+  pic 112493: beside-px 57 below-px 0
+  pic 112494: beside-px 57 below-px 0
+  pic 112495: beside-px 57 below-px 0
+  pic 112496: beside-px 57 below-px 0
+  pic 112497: beside-px 57 below-px 0
+  pic 112498: beside-px 57 below-px 0
+  pic 112499: beside-px 57 below-px 0
+  pic 112500: beside-px 57 below-px 0
+  pic 112501: beside-px 57 below-px 0
+  pic 112502: beside-px 57 below-px 0
+  pic 112503: beside-px 57 below-px 0
+  pic 112504: beside-px 57 below-px 0
+  pic 112505: beside-px 57 below-px 0
+  END picture (Link first beside Zelda) = 112489; stays beside to the last picture: True
+=== SPLIT POSES (r2 pictures) ===
+  T12 13473: pose picture 13476 (T12+3); box px 13465:64/56 13466:64/56 13467:64/56 13468:64/56 13469:64/56 13470:64/56 13471:64/56 13472:64/56 13473:64/56 13474:64/56 13475:64/56 13476:6/4 13477:6/4 13478:6/4 13479:6/4 13480:6/4
+  T12 29119: pose picture 29122 (T12+3); box px 29111:64/56 29112:64/56 29113:64/56 29114:64/56 29115:64/56 29116:64/56 29117:64/56 29118:64/56 29119:64/56 29120:64/56 29121:64/56 29122:6/4 29123:6/4 29124:6/4 29125:6/4 29126:6/4
+  T12 37026: pose picture 37029 (T12+3); box px 37018:64/56 37019:64/56 37020:64/56 37021:64/56 37022:64/56 37023:64/56 37024:64/56 37025:64/56 37026:64/56 37027:64/56 37028:64/56 37029:6/4 37030:6/4 37031:6/4 37032:6/4 37033:6/4
+  T12 52304: pose picture 52307 (T12+3); box px 52296:64/56 52297:64/56 52298:64/56 52299:64/56 52300:64/56 52301:64/56 52302:64/56 52303:64/56 52304:64/56 52305:64/56 52306:64/56 52307:6/4 52308:6/4 52309:6/4 52310:6/4 52311:6/4
+  T12 68171: pose picture 68174 (T12+3); box px 68163:64/56 68164:64/56 68165:64/56 68166:64/56 68167:64/56 68168:64/56 68169:64/56 68170:64/56 68171:64/56 68172:64/56 68173:64/56 68174:6/4 68175:6/4 68176:6/4 68177:6/4 68178:6/4
+  T12 75649: pose picture 75652 (T12+3); box px 75641:38/56 75642:38/56 75643:38/56 75644:38/56 75645:38/56 75646:38/56 75647:38/56 75648:38/56 75649:38/56 75650:38/56 75651:38/56 75652:6/4 75653:6/4 75654:6/4 75655:6/4 75656:6/4
+  T12 82327: pose picture 82330 (T12+3); box px 82319:46/56 82320:46/56 82321:46/56 82322:46/56 82323:46/56 82324:46/56 82325:46/56 82326:46/56 82327:46/56 82328:46/56 82329:46/56 82330:6/4 82331:6/4 82332:6/4 82333:6/4 82334:6/4
+  T12 95169: pose picture 95172 (T12+3); box px 95161:38/56 95162:38/56 95163:38/56 95164:38/56 95165:38/56 95166:38/56 95167:38/56 95168:38/56 95169:38/56 95170:38/56 95171:38/56 95172:6/4 95173:6/4 95174:6/4 95175:6/4 95176:6/4
