@@ -43,9 +43,15 @@ harness, journal, knowledge notes, and the final input movie. Game ROMs are not 
 - Video: [Can AI Beat the World Record in Super Mario Bros. 3?](https://www.youtube.com/watch?v=4X1SqY2Lt9Q)
 - Entry point: `README.md` in the folder; the movie, its input file and the verification are there — the search harness was not released.
 
+### Zelda: Second Quest — `zelda2q/`
+- Run: 31:07.84 (112,255 NES frames), Any% No Up+A from power-on to Link beside Zelda — 70.38 s under the human record (32:18 by Schicksal, 2022-05-10).
+- Imported from [`Zelda-Second-quest`](https://github.com/bearsgaming-ui/Zelda-Second-quest), including the input file, the movie, its verifier, and the independent verification reports.
+- Entry point: `README.md` in the folder; the movie, its input file and the verification are there — the search harness was not released.
+
 ## Repository layout
 
 - `zelda/` — Zelda harness, journal, and run.
+- `zelda2q/` — Zelda Second Quest run, movie, and verification.
 - `battletoads/` — Battletoads harness, journal, and run.
 - `contra/` — Contra harness, journal, and run.
 - `topgun/` — Top Gun Python AI player, corrected guidance IPS, landing search, and TAS input log (ROMs and save states not included).
@@ -58,6 +64,7 @@ harness, journal, knowledge notes, and the final input movie. Game ROMs are not 
 - `releases/release_battletoads_original.zip` came from https://github.com/bearsgaming-ui/AIBeatsBattletoads.
 - `releases/release_contra.zip` came from https://github.com/bearsgaming-ui/AI-Beats-Contra.
 - `releases/release_zelda.zip` came from https://github.com/bearsgaming-ui/AIBeatsZelda/blob/main/release.zip.
+- `releases/release_zelda2q_github.zip` came from https://github.com/bearsgaming-ui/Zelda-Second-quest (`zelda2q/` is its unpacked contents).
 
 ## Notes
 
@@ -70,6 +77,7 @@ harness, journal, knowledge notes, and the final input movie. Game ROMs are not 
 
 ROMs are not committed. Each game's `roms/` directory documents the expected filename and hash:
 - `zelda/roms/README.md`
+- `zelda2q/roms/README.md`
 - `battletoads/roms/README.md`
 - `contra/roms/README.md`
 - `tetris/roms/README.md`

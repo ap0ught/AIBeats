@@ -1,0 +1,127 @@
+﻿=== 1. REPLAYS ===
+  r1: pid 36108 core NesHawk saveram at launch [] power-on RAM 809c7a830009c113e0d6310fbc77d5eac0acba7b power-on cart RAM bytes [0] final RAM c791376abf0b61d1148560cf808287d6851aede9 lag 20543 framecount [1, 112494] step_ok True 1169.4 s bridge writes ['poke'] complete True
+  r2: pid 38012 core NesHawk saveram at launch [] power-on RAM 809c7a830009c113e0d6310fbc77d5eac0acba7b power-on cart RAM bytes [0] final RAM c791376abf0b61d1148560cf808287d6851aede9 lag 20543 framecount [1, 112494] step_ok True 1176.1 s bridge writes ['poke'] complete True
+[PASS] replay.identical: RAM sha1 differs on 0 rows, cart-RAM sha1 on 0 rows, of 112494; framecount/lag equal True
+[PASS] replay.final_sha1: final RAM sha1 c791376abf0b61d1148560cf808287d6851aede9 (builder claims c791376a...)
+[PASS] replay.fresh: blank cart RAM and no SaveRAM file at power-on in both
+[PASS] replay.core: NesHawk both
+  all-frames hash r1 179e22498a71248f516c852a9d2a4494a10dff1b r2 179e22498a71248f516c852a9d2a4494a10dff1b
+[PASS] ramdump.matches_hashes: kept RAM rows [0, 1000, 50000, 112493] hash to the per-frame sha1s
+
+=== 2. INPUTS / PADS ===
+  112493 inputs, input sha1 3e46e15b7dccff49a729319456632142e4d1c37e, header ['# frames=112493 valid_from_poweron=True run=h1']
+[PASS] inputs.scan: only controller-1 tokens, no L+R/U+D: 0 problems []
+[PASS] pad.p2_never: controller-2 bytes $F9/$FB nonzero on 0 frames []
+[PASS] pad.p1_no_phantom: game never latched a P1 button the log lacks ([])
+  Start presses 51, Select presses 3
+
+=== 3. MODES / FILE / DEATH ===
+  modes seen: {'$00': 55, '$01': 22, '$02': 380, '$03': 1750, '$04': 4206, '$05': 61597, '$06': 950, '$07': 25306, '$09': 9378, '$0A': 2005, '$0B': 2518, '$0C': 255, '$0E': 49, '$10': 561, '$12': 3461, '$13': 1}
+[PASS] no_death: mode $11 on 0 frames
+[PASS] no_continue_save_retry: mode $08 0 f, mode $0D 0 f
+[PASS] no_reset: title/file modes after M: 0; $15 jumps []
+[PASS] deaths_zero: death counts $630-2 at end [0, 0, 0]
+[PASS] second_quest: quest $62D = 1 on every play frame
+  modes before the first play frame: ['$00', '$01', '$02', '$03', '$04', '$0E'] (title / file select / register)
+[PASS] fresh_file: register-your-name mode $0E used before play (new file made in this run)
+
+=== 4. START ===
+  first mode-5 frame on the overworld M = input 234: room 77 Link (120,141) face 8
+  rows M-3..M+4 mode/sub: [(231, '03/00'), (232, '04/00'), (233, '04/00'), (234, '05/00'), (235, '05/00'), (236, '05/00'), (237, '05/00'), (238, '05/00')]
+  first input line with a button at/after M-4: 235 ('Left',)
+  first frame Link's X/Y/facing differs from M: 236 (118,141) face 2; input lines 235..236: [('Left',), ('Left',)]
+
+=== 5. SPLITS / END ===
+  mode $12 first frame input 13473 level 3 room 1B: clock (C0=M+1) 13238
+  mode $12 first frame input 29119 level 1 room 08: clock (C0=M+1) 28884
+  mode $12 first frame input 37026 level 7 room 2D: clock (C0=M+1) 36791
+  mode $12 first frame input 52304 level 5 room 4F: clock (C0=M+1) 52069
+  mode $12 first frame input 68171 level 4 room 00: clock (C0=M+1) 67936
+  mode $12 first frame input 75649 level 6 room 16: clock (C0=M+1) 75414
+  mode $12 first frame input 82327 level 2 room 20: clock (C0=M+1) 82092
+  mode $12 first frame input 95169 level 8 room 1B: clock (C0=M+1) 94934
+  mode $13 first frames: [112493]; level 9
+  rows e-4..last: [(112489, '05/00', np.int64(136), np.int64(136), np.int64(2)), (112490, '05/00', np.int64(136), np.int64(136), np.int64(2)), (112491, '05/00', np.int64(136), np.int64(136), np.int64(2)), (112492, '05/00', np.int64(136), np.int64(136), np.int64(2)), (112493, '13/00', np.int64(136), np.int64(136), np.int64(2))]
+  END clock (first mode-$13 frame - C0) = 112258
+
+=== 6. HEARTS ON EVERY FRAME (from M) ===
+   13175 clk  12940 L3 room 2B mode $05 (184,149) 2.996/3 -> 3.996/4 up container
+   23287 clk  23052 L0 room 23 mode $05 (48,141) 3.996/4 -> 2.996/4 DOWN [Link hit: $4F0 0->n within 2 f]
+   23288 clk  23053 L0 room 23 mode $05 (48,141) 2.996/4 -> 3.996/4 up [Link hit: $4F0 0->n within 2 f]
+   28765 clk  28530 L1 room 07 mode $05 (184,133) 3.996/4 -> 4.996/5 up container
+   36740 clk  36505 L7 room 3D mode $05 (184,133) 4.996/5 -> 5.996/6 up container
+   45738 clk  45503 L5 room 0D mode $05 (88,157) 5.996/6 -> 4.996/5 DOWN container
+   47550 clk  47315 L5 room 5F mode $05 (184,133) 4.996/5 -> 5.996/6 up container
+   67879 clk  67644 L4 room 10 mode $05 (184,141) 5.996/6 -> 6.996/7 up container
+   71256 clk  71021 L6 room 54 mode $05 (120,93) 6.996/7 -> 6.496/7 DOWN [Link hit: $4F0 0->n within 2 f]
+   75418 clk  75183 L6 room 26 mode $05 (88,93) 6.496/7 -> 7.496/8 up container
+   75748 clk  75513 L6 room 16 mode $12 (120,149) 7.496/8 -> 7.520/8 up
+   75749 clk  75514 L6 room 16 mode $12 (120,149) 7.520/8 -> 7.543/8 up
+   75750 clk  75515 L6 room 16 mode $12 (120,149) 7.543/8 -> 7.566/8 up
+   75751 clk  75516 L6 room 16 mode $12 (120,149) 7.566/8 -> 7.590/8 up
+   75752 clk  75517 L6 room 16 mode $12 (120,149) 7.590/8 -> 7.613/8 up
+   75753 clk  75518 L6 room 16 mode $12 (120,149) 7.613/8 -> 7.637/8 up
+   75754 clk  75519 L6 room 16 mode $12 (120,149) 7.637/8 -> 7.660/8 up
+   75755 clk  75520 L6 room 16 mode $12 (120,149) 7.660/8 -> 7.684/8 up
+   75756 clk  75521 L6 room 16 mode $12 (120,149) 7.684/8 -> 7.707/8 up
+   75757 clk  75522 L6 room 16 mode $12 (120,149) 7.707/8 -> 7.730/8 up
+   75758 clk  75523 L6 room 16 mode $12 (120,149) 7.730/8 -> 7.754/8 up
+   75759 clk  75524 L6 room 16 mode $12 (120,149) 7.754/8 -> 7.777/8 up
+   75760 clk  75525 L6 room 16 mode $12 (120,149) 7.777/8 -> 7.801/8 up
+   75761 clk  75526 L6 room 16 mode $12 (120,149) 7.801/8 -> 7.824/8 up
+   75762 clk  75527 L6 room 16 mode $12 (120,149) 7.824/8 -> 7.848/8 up
+   75763 clk  75528 L6 room 16 mode $12 (120,149) 7.848/8 -> 7.871/8 up
+   75764 clk  75529 L6 room 16 mode $12 (120,149) 7.871/8 -> 7.895/8 up
+   75765 clk  75530 L6 room 16 mode $12 (120,149) 7.895/8 -> 7.918/8 up
+   75766 clk  75531 L6 room 16 mode $12 (120,149) 7.918/8 -> 7.941/8 up
+   75767 clk  75532 L6 room 16 mode $12 (120,149) 7.941/8 -> 7.965/8 up
+   75768 clk  75533 L6 room 16 mode $12 (120,149) 7.965/8 -> 7.988/8 up
+   75769 clk  75534 L6 room 16 mode $12 (120,149) 7.988/8 -> 7.996/8 up
+   77293 clk  77058 L0 room 5F mode $05 (200,141) 7.996/8 -> 8.996/9 up container
+   91217 clk  90982 L8 room 4C mode $05 (88,157) 8.996/9 -> 7.996/8 DOWN container
+   94714 clk  94479 L8 room 1C mode $05 (152,189) 7.996/8 -> 8.996/9 up container
+  frames with a heart LOSS: [23287, 71256]; total lost 1.500 hearts
+  min raw hearts after M: 2.996 at input 234
+  Link-touch events ($4F0 0 -> n): 18
+     20598 L6 room 63 mode $05 hearts 3.996->3.996 near ['$2C', '$24', '$5F']
+     23287 L0 room 23 mode $05 hearts 3.996->3.996 near ['$02', '$60']
+     27469 L1 room 18 mode $05 hearts 3.996->3.996 near ['$2B', '$27', '$27']
+     27561 L1 room 18 mode $05 hearts 3.996->3.996 near ['$2B']
+     27884 L1 room 18 mode $05 hearts 3.996->3.996 near ['$2B']
+     27940 L1 room 18 mode $05 hearts 3.996->3.996 near ['$2B']
+     53203 L0 room 1B mode $05 hearts 5.996->5.996 near ['$2E']
+     64276 L4 room 50 mode $05 hearts 5.996->5.996 near ['$2C']
+     69405 L0 room 55 mode $05 hearts 6.996->6.996 near ['$2E', '$61']
+     71256 L6 room 54 mode $05 hearts 6.996->6.496 near ['$55', '$55']
+     71605 L6 room 44 mode $05 hearts 6.496->6.496 near ['$2B', '$23', '$23']
+     72222 L6 room 24 mode $05 hearts 6.496->6.496 near ['$2C', '$68']
+     85873 L8 room 7C mode $05 hearts 8.996->8.996 near ['$2B']
+     86039 L8 room 7C mode $05 hearts 8.996->8.996 near ['$2B', '$68']
+     96029 L0 room 6C mode $05 hearts 8.996->8.996 near ['$2E']
+     96876 L0 room 55 mode $05 hearts 8.996->8.996 near ['$2E', '$61']
+    106962 L9 room 23 mode $05 hearts 8.996->8.996 near ['$2B']
+    108119 L9 room 11 mode $05 hearts 8.996->8.996 near ['$2B', '$24']
+
+=== 7. DETAIL OF EVERY HEART DROP (incl. container) ===
+  23287: L0 room 23 Link (48,141) 3.996/4 -> 2.996/4; $4F0 [0, 0, 24, 24, 23, 23]; rupees 10->10; objects ['$60@(48,104)', '$02@(39,141)', '$02@(80,117)', '$60@(39,141)']
+  45738: L5 room 0D Link (89,157) 5.996/6 -> 4.996/5; $4F0 [0, 0, 0, 0, 0, 0]; rupees 59->59; objects ['$51@(120,128)', '$40@(72,128)', '$40@(168,128)']
+  71256: L6 room 54 Link (120,93) 6.996/7 -> 6.496/7; $4F0 [0, 0, 24, 23, 23, 22]; rupees 28->28; objects ['$2B@(54,189)', '$17@(187,93)', '$23@(132,125)', '$23@(112,120)', '$17@(112,141)', '$24@(64,93)', '$17@(128,125)', '$55@(170,92)', '$55@(107,93)', '$55@(126,102)']
+  91217: L8 room 4C Link (87,157) 8.996/9 -> 7.996/8; $4F0 [0, 0, 0, 0, 0, 0]; rupees 39->39; objects ['$51@(120,128)', '$40@(72,128)', '$40@(168,128)']
+
+=== 8. END ROWS (RAM) ===
+  112479: mode 05/00 L9 room 07 Link (120,159) face 8 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$5D@(112,157)', '$5D@(128,157)', '$3F@(144,181)']
+  112480: mode 05/00 L9 room 07 Link (120,158) face 8 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$5D@(112,157)', '$5D@(128,157)', '$3F@(144,181)']
+  112481: mode 05/00 L9 room 07 Link (120,157) face 8 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$5D@(128,157)', '$3F@(144,181)']
+  112482: mode 05/00 L9 room 07 Link (120,156) face 8 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$3F@(144,181)']
+  112483: mode 05/00 L9 room 07 Link (120,154) face 8 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$3F@(144,181)']
+  112484: mode 05/00 L9 room 07 Link (120,153) face 8 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$3F@(144,181)']
+  112485: mode 05/00 L9 room 07 Link (120,151) face 8 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$3F@(144,181)']
+  112486: mode 05/00 L9 room 07 Link (120,150) face 8 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$3F@(144,181)']
+  112487: mode 05/00 L9 room 07 Link (136,136) face 2 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$3F@(144,181)']
+  112488: mode 05/00 L9 room 07 Link (136,136) face 2 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$3F@(144,181)']
+  112489: mode 05/00 L9 room 07 Link (136,136) face 2 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$3F@(144,181)']
+  112490: mode 05/00 L9 room 07 Link (136,136) face 2 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$3F@(144,181)']
+  112491: mode 05/00 L9 room 07 Link (136,136) face 2 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$3F@(144,181)']
+  112492: mode 05/00 L9 room 07 Link (136,136) face 2 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$3F@(144,181)']
+  112493: mode 13/00 L9 room 07 Link (136,136) face 2 input ('Up',) objs ['$37@(120,136)', '$3F@(96,181)', '$3F@(144,181)']
+  RAM: Link reaches his final spot (np.int64(136), np.int64(136)) at input 112487 and stays there to the end

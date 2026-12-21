@@ -1,0 +1,28 @@
+﻿OURS  picture 234 (Link appears) -> picture 112489 (Link beside Zelda) = 112255 NES frames = 1867.841 s = 31:07.84
+HIS   A733 -> A117026 = 116293 video frames = 1938.217 s = 32:18.22 = 116484.5 NES frames
+MARGIN 4229.5 NES frames = 70.376 s in our favour (+-3 f = +-0.05 s measurement; +-100 ppm clock -> +-0.19 s)
+cross-check with his LiveSplit 32:18.20: 70.36 s
+builder's convention (first mode-$13 frame 112,493 - C0 235 = 112,258 = 31:07.89): our END picture is first-mode-$13 - 4 here (4), start picture = C0 - 1
+
+SPLITS (pose = first picture with Link holding the Triforce up and the B/A boxes empty; END = beside Zelda)
+split  our pose pic  ours NES f  ours time | his pose A  his NES f  his time | ours-his f    s  | his LiveSplit
+L2            13476       13242    3:40.34 |      13722    13010.4   3:36.48 |   +231.6  +3.85 | 3:36.4
+L1            29122       28888    8:00.68 |      29913    29228.0   8:06.33 |   -340.0  -5.66 | 8:06.2
+L8            37029       36795   10:12.24 |      38186    37514.7  10:24.22 |   -719.7 -11.97 | 10:24.1
+L4            52307       52073   14:26.46 |      54094    53448.9  14:49.35 |  -1375.9 -22.89 | 14:49.2
+L5            68174       67940   18:50.47 |      70772    70154.3  19:27.32 |  -2214.3 -36.84 | 19:27.2
+L6            75652       75418   20:54.90 |      78347    77741.8  21:33.57 |  -2323.8 -38.67 | 21:33.4
+L3            82330       82096   22:46.02 |      84924    84329.6  23:23.18 |  -2233.6 -37.17 | 23:23.0
+L7            95172       94938   26:19.70 |      99117    98546.0  27:19.73 |  -3608.0 -60.03 | 27:19.6
+Zelda        112489      112255   31:07.84 |     117026   116484.5  32:18.22 |  -4229.5 -70.38 | 32:18.2
+
+SEGMENTS (NES frames): split, ours, his, ours-his
+  L2       13242   13010.4   +231.6
+  L1       15646   16217.7   -571.7
+  L8        7907    8286.6   -379.6
+  L4       15278   15934.2   -656.2
+  L5       15867   16705.5   -838.5
+  L6        7478    7587.5   -109.5
+  L3        6678    6587.8    +90.2
+  L7       12842   14216.4  -1374.4
+  Zelda    17317   17938.5   -621.5

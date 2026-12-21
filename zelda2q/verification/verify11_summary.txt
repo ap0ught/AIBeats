@@ -1,0 +1,97 @@
+verify11 - independent check of the FINAL run h1 (logs/m10/h1.inputs.txt), Zelda Second Quest Any% No Up+A, 2026-11-17
+Method = verify9 (logs/m9/verify9_summary.txt). Code (mine): harness/verify11_replay.py, verify11_analyze.py,
+verify11_pics.py, verify11_times.py, verify11_oursheet.py, verify11_vodsheet.py. The builder's verify / clock / compliance
+code was NOT used. Full output: logs/m11/verify11_analysis.txt, verify11_pics.txt, verify11_times.txt (+ .json),
+verify11_r1/r2.meta.json.
+
+VERDICT: PASS. At identical on-screen events (Link first appears on the Overworld -> Link first beside Zelda):
+   ours 112,255 NES frames = 31:07.84     his 116,293 video frames = 116,484.5 NES frames = 32:18.22
+   MARGIN 4,229.5 +-3 NES frames = 70.38 +-0.05 s in our favour (+-0.2 s with a +-100 ppm clock tolerance on his capture).
+   Cross-check: his LiveSplit 32:18.20 - our 31:07.84 = 70.36 s. g1's verified margin (4,071.5 f) + the 158 frames h1
+   saves over g1 (112,651 -> 112,493 inputs) = 4,229.5 f: identical, so no measurement bug.
+   The builder's claim (RTA 112,258 f = 31:07.89, margin 4,223.5 f = 70.28 s in verify_h1.out) is CORRECT but 6 frames
+   (0.10 s) too small, for the same reason as in verify9 (record END offset, see problems a).
+
+1. REPLAYS. Two fresh isolated NesHawk instances (EmuHawk pids 36108 / 38012, both exited 0), power-on, blank cart RAM,
+   no SaveRAM file, power-on RAM sha1 809c7a83... Per-frame 2 KB RAM sha1 and 8 KB cart-RAM sha1 equal on all 112,494
+   rows (power-on + 112,493 inputs); framecount +1 per step (1 -> 112,494), lag 20,543 in both, 0 socket retries.
+   Final RAM sha1 c791376abf0b61d1148560cf808287d6851aede9 (= builder's claim). Hash of all per-frame hashes
+   179e22498a71248f516c852a9d2a4494a10dff1b (both). Input file sha1 3e46e15b7dccff49a729319456632142e4d1c37e,
+   112,493 inputs, 0 parse problems (controller-1 tokens only, no L+R / U+D). h1 = g1 input for input up to 98,627
+   (first difference 98,628, inside Level 9).
+   P2: bytes $F9/$FB = 0 on every frame; the game never latched a P1 button the log lacks.
+   Fresh Second Quest file: register-name mode $0E used before play (new file made in this run); quest $062D = 1 on
+   every play frame. No deaths: no mode $11; no $08 / $0D (CONTINUE / SAVE / RETRY); no title/file mode after play
+   starts; frame counter $15 never jumps (no reset); death counts $630-2 = 0 throughout.
+
+2. HEALTH on every frame (input 234 to 112,493). Damage: two hits, 1.5 hearts total, both in the g1 part of the run:
+   - input 23,287 (Overworld screen 0x23): object $02 touches Link ($4F0 0 -> 24), 4.0 -> 3.0 hearts; next frame
+     (23,288) Link picks up a heart (object $60 beside him), 3.0 -> 4.0. Net loss over 2 frames: 0.
+   - input 71,256 (Level-6 room 54): type-$55 projectile, 7.0 -> 6.5. Not refilled until the L6 Triforce (75,748-769).
+   Heart-container changes that are NOT damage: +1 at 13,175 / 28,765 / 36,740 / 47,550 / 67,879 / 75,418 / 77,293 /
+   94,714; -1 at 45,738 (internal L5 room 0D) and 91,217 (internal L8 room 4C) = old man's "pay a heart container"
+   rooms (object $51 + two flames $40, rupees unchanged, no $4F0 hit): a route choice, not damage.
+   No heart lost to damage after input 71,256 (i.e. none from the L6 Triforce onward, none in Level 9).
+   18 Link-touch events ($4F0 0 -> n): 16 as in g1 + 2 new harmless ones in Level 9 (106,962 room 23 and 108,119
+   room 11, Bubble $2B: no heart change). Full list: verify11_analysis.txt sections 6-7.
+
+3. OUR EVENTS (NesHawk; "picture i" = screenshot right after input i). Picture detectors in verify11_pics.py, checked
+   by eye.
+   START: first Overworld mode-5 RAM frame M = 234 (room 77). Link first appears in picture 234 (233 = empty sand);
+   first turn + HUD picture 237 (3 after appearing, same as the record's A733 -> A736). First button input 235 (Left).
+   END: RAM puts Link beside Zelda (136,136, facing left) at input 112,487; the PICTURE first shows him beside her at
+   112,489 (112,488: still over/below her) and he stays there; first mode-$13 frame = 112,493 = the last input
+   (builder's END confirmed). Same structure as g1 (RAM +2 = picture, picture +4 = mode $13).
+
+4. RECORD'S EVENTS (Twitch 1480365509). I re-extracted the frames myself (ffmpeg -copyts) from verify9's saved .ts
+   segments 3 and 487 into logs/m11/verify11_vod; PTS continuous at 60.000 fps; A = round((PTS - 60.000) x 60).
+   Looked at the frames: Link first appears A733 (A732 empty sand), turns A736; Link over/below Zelda A117023-025,
+   first beside her A117026, LiveSplit shows 32:18.2 (stopped) from A117027. verify9's A733 / A117026 CONFIRMED.
+
+5. SPLITS (pose convention: first picture with Link holding the Triforce up and the B/A boxes empty = first mode-$12
+   frame + 3 on all 8 of ours, detected from pictures; END = beside Zelda. Times from Link-appears.)
+   Record side: pose frames from knowledge/q2/record_events.json (verify3) - 2; NOT re-measured by me.
+   split  our pose pic  ours f   ours     | his f      his      | ours-his      | his LiveSplit
+   L2        13,476     13,242   3:40.34  | 13,010.4   3:36.48  |   +231.6 f  +3.85 s | 3:36.4
+   L1        29,122     28,888   8:00.68  | 29,228.0   8:06.33  |   -340.0 f  -5.66 s | 8:06.2
+   L8        37,029     36,795  10:12.24  | 37,514.7  10:24.22  |   -719.7 f -11.97 s | 10:24.1
+   L4        52,307     52,073  14:26.46  | 53,448.9  14:49.35  | -1,375.9 f -22.89 s | 14:49.2
+   L5        68,174     67,940  18:50.47  | 70,154.3  19:27.32  | -2,214.3 f -36.84 s | 19:27.2
+   L6        75,652     75,418  20:54.90  | 77,741.8  21:33.57  | -2,323.8 f -38.67 s | 21:33.4
+   L3        82,330     82,096  22:46.02  | 84,329.6  23:23.18  | -2,233.6 f -37.17 s | 23:23.0
+   L7        95,172     94,938  26:19.70  | 98,546.0  27:19.73  | -3,608.0 f -60.03 s | 27:19.6
+   Zelda    112,489    112,255  31:07.84  |116,484.5  32:18.22  | -4,229.5 f -70.38 s | 32:18.2
+   Segments ours / his (NES f): L2 13,242/13,010.4  L1 15,646/16,217.7  L8 7,907/8,286.6  L4 15,278/15,934.2
+   L5 15,867/16,705.5  L6 7,478/7,587.5  L3 6,678/6,587.8  L7 12,842/14,216.4  Zelda 17,317/17,938.5.
+   (Our 8 mode-$12 frames 13,473 / 29,119 / 37,026 / 52,304 / 68,171 / 75,649 / 82,327 / 95,169 equal g1's; in the
+   builder's C0 = 235 convention: 13,238 / 28,884 / 36,791 / 52,069 / 67,936 / 75,414 / 82,092 / 94,934 / END 112,258.)
+   Error: ours exact; his +-2 f per split (verify3), +-1 f at START/END.
+
+6. ERROR BAR of the margin: +-1 video frame sampling at each end (60 vs 60.0988 Hz) -> +-1.4 f; HUD-vs-Link start
+   ambiguity (his HUD 4 frames after Link, ours 3) -> up to -1 f; total +-3 f = +-0.05 s. Clock tolerance of his
+   capture/console +-100 ppm -> +-0.19 s.
+
+SCREENSHOTS (logs/m11/verify11_keyframes/):
+   ours_i000233_before_link.png, ours_i000234_START_link_appears.png, ours_i000237_first_turn_hud.png,
+   ours_i112488_below_zelda.png, ours_i112489_END_beside_zelda.png, ours_i112493_first_mode13.png,
+   ours_split_L2_pose_i013476.png ... ours_split_L7_pose_i095172.png (8 Triforce poses),
+   wr_A732_before_link.png, wr_A733_START_link_appears.png, wr_A736_first_turn.png, wr_A117025_below_zelda.png,
+   wr_A117026_END_beside_zelda.png, wr_A117027_timer_stopped.png
+   Sheets (verify9 format): logs/m11/verify11_ours_start_sheet.png (pics 224-247), verify11_ours_end_sheet.png
+   (112474-112505; 112494+ are "x" pictures, no buttons, after the run), verify11_wr_start_sheet.png (A728-742),
+   verify11_wr_end_sheet.png (A117016-035), verify11_wr_end_timer.png (LiveSplit A117022-031),
+   verify11_ours_split_poses_sheet.png. All replay pictures: logs/m11/verify11_shots/ (r1 220-250, 112380-112505;
+   r2 T12-8..T12+7 for the 8 Triforces).
+
+PROBLEMS
+   a) The builder's verify_h1.out still takes the record END as 116,481.5 ("snap frame - 2", from a 1Q quickerNES
+      run). Measured in 2Q/NesHawk the beside-Zelda picture comes 4 frames BEFORE the first mode-$13 frame, so the
+      record's mode-$13-equivalent is 116,487.5 in his convention; the margin is 4,229.5 f = 70.38 s, not 4,223.5 f =
+      70.28 s. In the record's favour: the claim holds and slightly undersells. (Same finding as verify9; not fixed.)
+   b) "No damage" is only true from input 71,256 on; the run takes 1.5 hearts of damage (23,287 and 71,256), net 1.0
+      after the immediate heart pickup at 23,288. Damage is allowed; not a rule problem.
+   c) Record split poses (L2..L7) not re-measured by me (no new VOD download); START / END were re-checked.
+   d) Not done: a full-RAM row-by-row comparison of g1 vs h1 (verify9's g1 RAM dump has been deleted); the input logs
+      are identical up to 98,627 and the hearts/touch lists match g1 exactly up to there.
+   e) bridge.lua contains the word "poke"; my replay sends only state / step / ram / ramd / screenshot.
+   My 230 MB RAM dump (verify11_r1.ram.npy) was deleted after the analysis was written.
