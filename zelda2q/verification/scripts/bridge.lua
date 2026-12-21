@@ -279,7 +279,7 @@ local function handle(line)
     local arr = mainmemory.read_bytes_as_array(tonumber(a), tonumber(l))
     send(tohex(arr))
   elseif cmd == "ramd" then
-    local dom, a, l = rest:match("^(%S+)%s+(%d+)%s+(%d+)$")
+    local dom, a, l = rest:match("^(.-)%s+(%d+)%s+(%d+)$")
     local arr = memory.read_bytes_as_array(tonumber(a), tonumber(l), dom)
     send(tohex(arr))
   elseif cmd == "branch" then

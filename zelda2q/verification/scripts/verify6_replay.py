@@ -164,6 +164,7 @@ def main():
             "started": time.strftime("%Y-%m-%d %H:%M:%S")}
     print(f"[{a.tag}] {len(frames)} inputs in file, replaying {n}; header {head}; parse problems {len(bad)}",
           flush=True)
+    OUT.mkdir(parents=True, exist_ok=True)
     ram = np.lib.format.open_memmap(OUT / f"verify6_{a.tag}.ram.npy", mode="w+", dtype=np.uint8, shape=(n + 1, 2048))
     wram = np.lib.format.open_memmap(OUT / f"verify6_{a.tag}.wram.npy", mode="w+", dtype=np.uint8,
                                      shape=(n + 1, 8192))

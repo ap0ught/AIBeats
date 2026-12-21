@@ -41,7 +41,7 @@ def main():
     n = len(frames)
     shots = ranges(a.shots)
     shot_dir = OUT / "verify11_shots"
-    shot_dir.mkdir(exist_ok=True)
+    shot_dir.mkdir(parents=True, exist_ok=True)
     btxt = BRIDGE_LUA.read_text(encoding="utf-8", errors="replace")
     meta = {"tag": a.tag, "inputs": str(inp), "inputs_sha1": hashlib.sha1(inp.read_bytes()).hexdigest(),
             "header": head, "n": n, "parse_problems": bad, "rom_sha1": hashlib.sha1(ROM.read_bytes()).hexdigest(),

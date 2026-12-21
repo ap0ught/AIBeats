@@ -88,8 +88,8 @@ def main():
             if e.get("System") == "NES" and e.get("Type") == "Save RAM":
                 e["Path"] = str(work / "SaveRAM")
     else:
-        print("WARNING: no config.ini in the BizHawk folder; BizHawk's defaults are used (start it once first so a "
-              "config exists, and make sure no Zelda .SaveRAM file of yours is in its NES SaveRAM folder)")
+        raise SystemExit("No config.ini in the BizHawk folder; start BizHawk once and close it before running "
+                         "verification so a private config with isolated NES Save RAM can be created.")
     cfg = work / "config.ini"
     if conf:
         cfg.write_text(json.dumps(conf, indent=1), encoding="utf-8")
